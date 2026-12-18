@@ -2,7 +2,7 @@
   "version": 1,
   "login": "FinchykidCodes",
   "seed": "#F44A66",
-  "seedFromAvatar": true,
+  "seedFromAvatar": false,
   "scheme": "tonalSpot",
   "motion": true,
   "iconFill": true,
@@ -23,13 +23,13 @@
   "hero": {
     "greeting": "Hi, I'm",
     "name": "Finchykid",
-    "subtitle": "I am A MCBE Youtuber",
-    "typing": true,
+    "subtitle": "I am a MCBE Youtuber",
+    "typing": false,
     "avatarShape": "cookie",
     "chips": [
       {
-        "icon": "brand:youtube",
-        "label": "FinchykidYT"
+        "icon": "location_on",
+        "label": "None Yo Buisnes"
       }
     ]
   },
@@ -37,12 +37,16 @@
     "title": "About me",
     "items": [
       {
-        "icon": "gamepad",
-        "label": "Gamer"
+        "icon": "person",
+        "label": "Hive Glazer"
       },
       {
-        "icon": "brand:youtube",
-        "label": "Youtuber"
+        "icon": "code",
+        "label": "Bedrock > java"
+      },
+      {
+        "icon": "palette",
+        "label": "Android Mogs"
       }
     ]
   },
@@ -87,7 +91,12 @@
   },
   "projects": {
     "source": "pinned",
-    "repos": [],
+    "repos": [
+      "pixel-garden",
+      "tiny-weather",
+      "echo-bot",
+      "dotfiles"
+    ],
     "overrides": {},
     "empty": "No description yet.",
     "fork": "Fork"
@@ -99,7 +108,7 @@
     "repos": "Public repos",
     "followers": "Followers",
     "calendar": "Last 21 days",
-    "weekdays": "MTWTFSS",
+    "weekdays": "SMTWTFS",
     "languages": "Languages across my repositories",
     "showLanguages": true
   },
@@ -110,20 +119,7 @@
     "days": "days"
   },
   "socials": {
-    "items": [
-      {
-        "icon": "brand:telegram",
-        "url": "https://t.me/"
-      },
-      {
-        "icon": "brand:discord",
-        "url": "https://discord.com/"
-      },
-      {
-        "icon": "brand:x",
-        "url": "https://x.com/"
-      }
-    ],
+    "items": [],
     "variant": "chip",
     "fill": "tonal",
     "card": true
@@ -133,8 +129,14 @@
       {
         "icon": "language",
         "label": "My website",
-        "url": "https://finchykid.carrd.co/",
+        "url": "https://example.com",
         "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "tonal"
       }
     ]
   }
