@@ -1,5 +1,5 @@
 {
- "key": "8940bac8",
+ "key": "90fafa67",
  "stars": 1,
  "contributions": 92,
  "repos": 6,
@@ -101,9 +101,13 @@
    {
     "c": 56,
     "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
     "today": true
    },
-   null,
    null,
    null,
    null,
