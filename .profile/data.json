@@ -1,25 +1,25 @@
 {
- "key": "aa391b07",
- "stars": 1,
- "contributions": 101,
+ "key": "86bd4484",
+ "stars": 2,
+ "contributions": 121,
  "repos": 6,
  "followers": 1,
  "languages": [
   [
    "HTML",
-   26013
+   27715
   ],
   [
    "CSS",
-   9420
+   10948
+  ],
+  [
+   "JavaScript",
+   8445
   ],
   [
    "C#",
    6896
-  ],
-  [
-   "JavaScript",
-   6555
   ]
  ],
  "days": [
@@ -114,7 +114,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 20,
     "day": 30,
     "today": true
    },
@@ -124,7 +124,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 2
  },
  "pins": [
@@ -151,7 +151,7 @@
    "url": "https://github.com/FinchykidCodes/Static-website",
    "text": "For my website",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "HTML",
    "topics": []
   }
@@ -167,21 +167,21 @@
    "topics": []
   },
   {
+   "name": "Static-website",
+   "url": "https://github.com/FinchykidCodes/Static-website",
+   "text": "For my website",
+   "fork": false,
+   "stars": 1,
+   "language": "HTML",
+   "topics": []
+  },
+  {
    "name": "register",
    "url": "https://github.com/FinchykidCodes/register",
    "text": "Grab your own sweet-looking '.is-a.dev' subdomain.",
    "fork": true,
    "stars": 0,
    "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "Static-website",
-   "url": "https://github.com/FinchykidCodes/Static-website",
-   "text": "For my website",
-   "fork": false,
-   "stars": 0,
-   "language": "HTML",
    "topics": []
   },
   {
